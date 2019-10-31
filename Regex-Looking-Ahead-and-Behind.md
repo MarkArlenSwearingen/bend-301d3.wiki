@@ -1,0 +1,3 @@
+I can foresee the benefits of the regex Looking Ahead and Behind functionality especially combined with the negation operator.  The information between curly braces{} could be gathered or removing some quote characters from Python data so that it could be used in javaScript.  If information has certain data formatting when retrieved using and API, a regex could be used to correctly format the data.
+
+Having converted data between Customer Information Systems, it is very clear to me that being able to identify data formatting issues is great for cleaning up the data before it causes issues in the new system.
