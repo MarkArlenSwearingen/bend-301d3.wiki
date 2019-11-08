@@ -1,0 +1,5 @@
+Call stacks are the order of programs being processed in a synchronous manner.  They work by the principle of LIFO an acronym for Last In First Out.  Contrary to the roundabouts in Bend where drivers yield to those already in the round about, in France those entering the roundabout have right of way.  French roundabout laws are like LIFO.  The last one in gets to be the first one out.  Those who get pushed to the inside have to wait for all those entering the roundabout before leaving.
+
+There is a tool to determine where your Uber driver is in the roundabout.  It's called debugging break points.  It's like remotely putting on all the cars brakes.  Traffic stops.  You can even inquire about the drivers of each car, or in the case of a program, the variables in the code.
+
+Remember to remotely turn off everybody's brakes or your code may halt at the roundabout.
