@@ -1,0 +1,6 @@
+Form Security:  One of the main take-aways from the article below is that you can't rely upon any user including yourself to be safe because anyone could ave been hacked.  The key point here is even yourself.  You're not being paranoid because there are people out there trying to get your data!
+https://developer.mozilla.org/en-US/docs/Learn/HTML/Forms/Sending_and_retrieving_form_data
+"The most important rule is: never ever trust your users, including yourself; even a trusted user could have been hijacked."
+
+The net ninja has an excellent set of videos that address how to customize forms to provide a unique look and feel. For radio buttons and check boxes, the technique is to first hide the existing ratio buttons and check boxes and replace them with an image.  CSS styling is used to correctly position the images.  Input id's and label for's are used to associate the label text as a selection.  CSS styling positions the images for the radio buttons and check boxes desired.  More information on styling text input, select boxes and forms is available at: 
+https://www.youtube.com/playlist?list=PL4cUxeGkcC9g5_p_BVUGWykHfqx6bb7qK
